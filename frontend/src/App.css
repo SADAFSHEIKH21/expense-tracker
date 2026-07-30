@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+}
+
+.app-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 24px 16px 60px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: 24px;
+  color: #2c3e50;
+}
+
+.expense-form {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.expense-form h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.form-row label {
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+  color: #555;
+}
+
+.form-row input {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.expense-form button {
+  width: 100%;
+  padding: 10px;
+  background: #2f80ed;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.expense-form button:hover {
+  background: #1b66c9;
+}
+
+.total-box {
+  background: #2c3e50;
+  color: #fff;
+  padding: 14px 20px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  text-align: right;
+}
+
+.total-box span {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.expense-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.expense-table th,
+.expense-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  font-size: 0.9rem;
+}
+
+.expense-table th {
+  background: #f0f2f5;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: #666;
+}
+
+.delete-btn {
+  background: #eb5757;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.delete-btn:hover {
+  background: #c93f3f;
+}
+
+.empty-state {
+  text-align: center;
+  color: #888;
+  padding: 20px;
+}
+
+/* Basic responsive design */
+@media (max-width: 500px) {
+  .expense-table th:nth-child(2),
+  .expense-table td:nth-child(2) {
+    display: none; /* hide category column on very small screens */
+  }
+}
