@@ -31,7 +31,7 @@ A full-stack MERN application to add, view, and delete personal expenses, with a
 \`\`\`bash
 cd backend
 npm install
-cp .env.example .env   # add your own MongoDB URI
+cp .env 
 npm run dev
 \`\`\`
 
