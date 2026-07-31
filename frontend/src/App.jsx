@@ -3,17 +3,14 @@ import axios from "axios";
 import ExpenseForm from "./components/ExpenseForm";
 import ExpenseList from "./components/ExpenseList";
 
-// While developing locally this points at your local backend.
-// After you deploy the backend (e.g. on Render), replace this with
-// your deployed backend URL, or better, set VITE_API_URL as an
-// environment variable in Vercel/Netlify so you don't have to edit code.
+
 const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000/api/expenses";
 
 function App() {
   const [expenses, setExpenses] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  // Runs once when the component mounts, like an @PostConstruct init call
+  
   useEffect(() => {
     fetchExpenses();
   }, []);
